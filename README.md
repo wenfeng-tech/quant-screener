@@ -9,10 +9,10 @@ RSI(14) 经典底背离形态，按信号日龄分桶（0–5 天），并叠加
 
 ## 在线访问
 
-👉 **https://wenfeng-tech.github.io/quant-screener-v2/**
+👉 **https://finance.radiantofficial.com/**
 
 网页版一份文件自适应：宽屏为电脑版三列布局，窄屏自动切手机版布局。
-数据文件地址为 `https://wenfeng-tech.github.io/quant-screener-v2/data.js`。
+数据文件地址为 `https://finance.radiantofficial.com/data.js`。
 
 ## 股票池
 
