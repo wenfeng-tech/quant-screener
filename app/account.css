@@ -50,3 +50,10 @@
 .pf-ava .pf-up{font-size:12px;color:#2f7fd6;cursor:pointer}
 .pf-ro{font-size:13px;padding:10px 12px;border-radius:9px;background:var(--panel2,#f2f5f9);
   border:1px solid var(--line)}
+
+/* 窄屏登录入口修复（2026-12-29）：页面原样式在 ≤1023px 时隐藏 .login，
+   导致未登录状态下窄屏没有任何登录入口。此处仅恢复账户登录按钮的显示，
+   登录后按钮由脚本内联样式隐藏、账户芯片照常显示，桌面布局不变。 */
+@media(max-width:1023px){
+  #btnLogin{display:inline-block}
+}
