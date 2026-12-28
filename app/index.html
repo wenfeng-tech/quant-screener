@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#0a101d">
 <title>QuantScreener 量化选股 · RSI底背离筛选</title>
 <script src="vendor/echarts.min.js"></script>
+<script src="vendor/supabase.js"></script>
+<link rel="stylesheet" href="account.css">
 <style>
 :root{
   --bg:#0a101d; --panel:#101a2e; --panel2:#152239; --line:#1e2c4a; --line2:#2a3c66;
@@ -857,7 +859,7 @@ document.addEventListener('click', e=>{
 });
 
 // ===== top actions =====
-document.getElementById('btnLogin').onclick = ()=>toast('登录功能规划中，敬请期待');
+/* 登录按钮由 account.js（Radiant 账户模块）接管 */
 document.getElementById('btnBell').onclick = ()=>toast('通知功能规划中，敬请期待');
 document.getElementById('btnFull').onclick = ()=>{
   try{
@@ -2051,5 +2053,6 @@ document.getElementById('btnRefresh').onclick = function(){
   });
 };
 </script>
+<script src="account.js"></script>
 </body>
 </html>
